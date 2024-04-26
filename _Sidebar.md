@@ -1,3 +1,3 @@
 
-0) primera página del wiki
-1) segunda página del wiki
+0) primera página del wiki.md
+1) segunda página del wiki.md
